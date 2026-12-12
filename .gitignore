@@ -1,0 +1,10 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+/packages/
+*.user
+*.suo
+*.local.config
+.env
+[Bb]ills/
+[Ll]ogin[Ll]og.txt
